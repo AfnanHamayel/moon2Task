@@ -1,0 +1,214 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+
+}
+
+html { 
+
+ --primaryColor:#3A3845; 
+ --primaryFont:Inter ;  
+
+
+} 
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 21.84px 0px;
+
+
+
+}
+.menu{
+
+    display:none;  
+ }
+
+
+ @media screen and (min-width:0 ) and (max-width:996px) {
+
+ .menu{
+
+    display: flex;  
+ }
+
+   
+ .list{
+    display: none;
+ } 
+ .icons {
+
+    display: none;
+ }
+
+
+
+
+} 
+
+.Collection-Section {
+
+   
+   
+  
+    padding-bottom: 40px;
+    padding-top: 40px;
+
+
+
+
+}
+
+
+
+.Collection {
+    width: calc((100% - 90px) / 4);
+
+    text-align: center;
+}
+
+.Collection h2 {
+
+    text-align: center;
+    margin-top: 36px; 
+    
+    text-transform: capitalize; 
+    color: var(--primaryColor);  
+}
+
+
+ @media screen and (min-width:0 ) and (max-width:400px) {
+
+
+ 
+    
+  
+
+   .Collection-Section .row{ 
+
+    flex-direction: column;   
+
+   } 
+
+
+   .Collection{
+
+    width: 100%; 
+
+
+   }
+
+
+
+
+}
+
+
+
+ @media screen and (min-width:401px ) and (max-width:770px) {
+
+
+   .Collection{
+
+    width: calc((100% - 30px) / 2); 
+
+
+  
+} 
+
+
+
+
+}
+
+ @media screen and (min-width:771px ) and (max-width:1300px) {
+
+
+ 
+
+
+
+   .Collection{
+  width: calc((100% - 60px) / 3); 
+
+
+
+   
+}
+
+
+
+} 
+
+
+ .Collection img {
+    width: 100%;
+}
+
+
+
+
+
+.container {
+  
+
+   
+    width: calc(100% - 20%); 
+    margin:0 auto ; 
+    
+
+
+}
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    flex-wrap: wrap; 
+    flex-direction: row;
+    gap: 30px; 
+   
+    
+
+   
+    
+
+
+}
+.list ul {
+
+    display: flex;
+    gap: 60px;
+    list-style-type: none; 
+    
+
+}
+.list a {
+
+    text-decoration: none; 
+    font-size: 14px; 
+    font-weight:400 ; 
+    font-family: var(--primaryFont); 
+   
+
+    color: var(--primaryColor); 
+  
+}
+
+
+
+.icons ul {
+
+    display: flex;
+    gap: 24px;
+    list-style-type: none;
+
+
+}
+
+
+ 
+ 
